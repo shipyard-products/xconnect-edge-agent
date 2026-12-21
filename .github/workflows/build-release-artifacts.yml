@@ -70,7 +70,7 @@ jobs:
 
   prep:
     name: Prep
-    if: !(github.event_name == 'workflow_dispatch' && inputs.verify_vault_only)
+    if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.verify_vault_only) }}
     runs-on: ubuntu-latest
     outputs:
       git_commit_short: ${{ steps.meta.outputs.git_commit_short }}
