@@ -458,3 +458,10 @@ XHTTP 基于 HTTP/3 与 HTTP/2 传输封装，在面对复杂的跨国网络抖�
 </details>
 
 </details>
+
+## License
+
+`Apache-2.0 AND LicenseRef-MITNC-1.0`
+
+- Primary license: [Apache-2.0](LICENSE)
+- Supplemental addendum: [LICENSE-MITNC-1.0](LICENSE-MITNC-1.0) (NO CLAUDE License / `MITNC-1.0`, referencing <https://github.com/the-shop/mitnc>; applies to Shipyard Products original works and modifications only while preserving upstream/third-party notices).
